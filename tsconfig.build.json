@@ -1,0 +1,11 @@
+{
+  "extends": "@tsconfig/node24",
+  "include": ["src"],
+  "exclude": ["**/*.test.*"],
+  "compilerOptions": {
+    "rootDir": "src",
+    "declaration": true,
+    "outDir": "dist",
+    "types": ["node"]
+  }
+}

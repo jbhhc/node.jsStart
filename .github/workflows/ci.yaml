@@ -18,7 +18,7 @@ jobs:
           sudo apt install lefthook
 
       - name: Setup pnpm
-        uses: threeal/setup-pnpm-action@v1.0.0
+        uses: threeal/setup-pnpm-action@v2.0.0
         with:
           version: 10.33.4
 
